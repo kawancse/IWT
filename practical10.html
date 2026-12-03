@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f3f4f6;
+      color: #1f2937;
+    }
+
+    .skip { position: absolute; left: -999px; }
+    .skip:focus { left: 0; background: yellow; padding: 10px; }
+
+  
+    a:focus, button:focus, input:focus, select:focus, textarea:focus {
+      outline: 3px solid #f59e0b;
+    }
+
+    header { background: #4c1d95; color: white; padding: 15px 25px; }
+    header h1 { margin: 0 0 10px 0; }
+
+    nav a { color: white; margin-right: 15px; padding: 5px; }
+
+    main { max-width: 800px; margin: auto; padding: 20px; }
+
+   
+    .page { display: none; background: white; padding: 20px; border-radius: 8px; }
+    #dashboard { display: block; }
+    main:has(.page:target) #dashboard:not(:target) { display: none; }
+    .page:target { display: block; }
+
+    h2 { margin-top: 0; color: #4c1d95; }
+
+
+    .success { background: #dcfce7; color: #14532d; padding: 10px; }
+    .warning { background: #fef3c7; color: #78350f; padding: 10px; }
+    .error { background: #fee2e2; color: #7f1d1d; padding: 10px; }
+
+   
+    table { width: 100%; border-collapse: collapse; }
+    th { background: #4c1d95; color: white; text-align: left; }
+    th, td { padding: 10px; border-bottom: 1px solid #d1d5db; }
+
+
+    label { display: block; margin-top: 12px; font-weight: bold; }
+    input, select, textarea { width: 100%; padding: 8px; box-sizing: border-box; }
+
+    button { margin-top: 15px; padding: 10px 20px; cursor: pointer; }
+    .main-btn { background: #6d28d9; color: white; border: none; }
+
+    footer { text-align: center; padding: 15px; }
+    .yo{
+      width: 300px;
+      height: 70px;
+      
+    }
+  </style>
+</head>
+
+<body>
+
+  <a class="skip" href="#main-content">Skip to main content</a>
+
+  <header>
+    <img class="yo" src="https://lntedutech.com/wp-content/uploads/2024/07/chitkara-university.png" alt="Student Portal logo" width="50" height="50">
+    <h1>Student Portal</h1>
+    <nav>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#notices">Notices</a>
+      <a href="#results">Results</a>
+      <a href="#support">Support</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <div class="page" id="dashboard">
+      <h2>Welcome, kawan</h2>
+      <img src="student photo random.jpg" alt="Photo of Student Name" width="80" height="80">
+      <ul>
+        <li>Roll No: 2610990450</li>
+        <li>Course: B.Tech Computer Science</li>
+        <li>Attendance: 99%</li>
+      </ul>
+    </div>
+
+    <div class="page" id="notices">
+      <h2>Notices</h2>
+      <p class="success"><b>Success:</b> Your fee payment was received.</p>
+      <p class="warning"><b>Warning:</b> Your attendance in Mathematics is below 75%.</p>
+      <p class="error"><b>Error:</b> Your assignment upload failed.</p>
+    </div>
+
+    <div class="page" id="results">
+      <h2>Results</h2>
+      <table>
+        <caption>Semester 1 marks</caption>
+        <tr>
+          <th>Subject</th>
+          <th>Marks</th>
+          <th>Grade</th>
+        </tr>
+        <tr><td>Fundamentals of CS</td><td>82</td><td>A</td></tr>
+        <tr><td>Mathematics</td><td>74</td><td>B+</td></tr>
+        <tr><td>Web Design</td><td>90</td><td>A+</td></tr>
+      </table>
+    </div>
+
+    <div class="page" id="support">
+      <h2>Contact Support</h2>
+
+      <form action="#sent" method="get">
+        <label for="name">Name (required)</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email (required)</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="topic">Topic (required)</label>
+        <select id="topic" name="topic" required>
+          <option value="">-- Select a topic --</option>
+          <option>Fees</option>
+          <option>Results</option>
+          <option>Login problem</option>
+        </select>
+
+        <label for="msg">Message (required, at least 10 characters)</label>
+        <textarea id="msg" name="msg" rows="3" required minlength="10"></textarea>
+
+        <button class="main-btn" type="submit">Send Message</button>
+        <button type="reset">Clear form</button>
+      </form>
+    </div>
+
+    <div class="page" id="sent">
+      <h2>Message Sent</h2>
+      <p class="success"><b>Success:</b> Your message was sent.</p>
+      <p><a href="#dashboard">Back to Dashboard</a></p>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Student Portal</p>
+  </footer>
+
+</body>
+
+</html>
