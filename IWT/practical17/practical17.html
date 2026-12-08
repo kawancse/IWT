@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Store</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+            text-align: center;
+            margin: 0;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            padding: 20px;
+            animation: slide 2s;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            border-radius: 10px;
+            transition: transform 0.5s;
+        }
+
+        .card:hover {
+            transform: scale(1.1);
+        }
+
+        img {
+            width: 150px;
+            height: 120px;
+            transition: transform 0.5s;
+        }
+
+        img:hover {
+            transform: rotate(10deg);
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            transition: background-color 0.5s, transform 0.5s;
+        }
+
+        button:hover {
+            background-color: green;
+            transform: scale(1.1);
+        }
+
+        @keyframes slide {
+            from {
+                transform: translateY(-50px);
+            }
+
+            to {
+                transform: translateY(0);
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Samsung </h1>
+        <p>Explore Our Products</p>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS89-0bqPBt12CDik5OP0jJ7CoYcPmv6dnZSSWskNpleA&s=10" alt="Laptop">
+            <h2>Galaxy book</h2>
+            <p>Price: ₹450,000</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="data:image/jpeg;base64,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" alt="Mobile">
+            <h2>S26 Ultra</h2>
+            <p>Price: ₹150,000</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqi7G6TfDCeSOSSaNd_w2ob5si-Ang-MG-A1_QX2XSDQ&s=10" alt="Headphones">
+            <h2>Headphones</h2>
+            <p>Price: ₹50,000</p>
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

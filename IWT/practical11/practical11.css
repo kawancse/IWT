@@ -1,0 +1,25 @@
+body {
+            background-color: #f4f7fc;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        h2 {
+            color: #9b1818;
+            text-align: center;
+        }
+
+        .info {
+            font-size: 18px;
+            color: #333;
+        }
+
+        #about {
+            background-color: #e0f2fe;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .hobbies li {
+            padding: 8px;
+        }

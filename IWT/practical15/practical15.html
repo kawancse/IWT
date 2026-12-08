@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>News Portal</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 2vh;
+        }
+
+        nav {
+            background-color: black;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 1rem;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2%;
+            padding: 2%;
+        }
+
+        .news {
+            background-color: white;
+            width: 48%;
+            padding: 2%;
+            margin-bottom: 2%;
+            border: 1px solid gray;
+        }
+
+        .news h2 {
+            color: darkblue;
+            font-size: 1.5rem;
+        }
+
+        footer {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+        }
+
+        /* Tablet */
+        @media (max-width: 768px) {
+            .news {
+                width: 100%;
+            }
+        }
+
+        /* Mobile */
+        @media (max-width: 480px) {
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+
+            header h1 {
+                font-size: 1.5rem;
+            }
+
+            .news h2 {
+                font-size: 1.2rem;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Daily News Portal</h1>
+        <p>Your Daily Source of Information</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Sports</a>
+        <a href="#">Technology</a>
+        <a href="#">World</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="news">
+            <h2>Technology News</h2>
+            <p>New technologies are changing the world and making life easier.</p>
+        </div>
+
+        <div class="news">
+            <h2>Sports News</h2>
+            <p>Latest updates about cricket, football and other sports.</p>
+        </div>
+
+        <div class="news">
+            <h2>World News</h2>
+            <p>Get the latest updates and important events from around the world.</p>
+        </div>
+
+        <div class="news">
+            <h2>Education News</h2>
+            <p>Latest updates about education, schools and universities.</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© Latest News </p>
+    </footer>
+
+</body>
+</html>
